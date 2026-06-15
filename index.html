@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercise 3 - Sunday</title>
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            text-align: center;
+            margin-top: 60px;
+        }
+        #message {
+            font-size: 32px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <p id="message"></p>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script>
+        $(function () {
+            if (new Date().getDay() === 0) {
+                $("#message").text("It is Sunday!").css("color", "green");
+            } else {
+                $("#message").text("It is not Sunday.").css("color", "blue");
+            }
+        });
+    </script>
+</body>
+</html>
